@@ -1,0 +1,6 @@
+faster-whisper>=1.1
+av>=15,<16
+sounddevice
+numpy
+nvidia-cublas-cu12
+nvidia-cudnn-cu12>=9,<10
